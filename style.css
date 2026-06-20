@@ -1,0 +1,113 @@
+/*
+Theme Name: WP TW Theme
+Theme URI: https://badgames.com/
+Author: Badgames
+Description: Minimal Tailwind-first WordPress theme that depends on WP Lazy Lib for Tailwind utilities.
+Version: 0.1.3
+Requires at least: 6.0
+Requires PHP: 7.4
+Requires Plugins: wp-lazy-lib
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wp-tw-theme
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+}
+
+.wp-site-blocks img,
+.wp-tw-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-tw-content :where(p, ul, ol, blockquote, pre, table) {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.wp-tw-content :where(h1, h2, h3, h4, h5, h6) {
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.wp-tw-content a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+.menu,
+.wp-site-blocks nav ul,
+.widget ul,
+.widget ol {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.menu a,
+.wp-site-blocks nav a,
+.widget a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.wp-site-blocks nav a:hover,
+.widget a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+.widget :where(h1, h2, h3, h4, h5, h6) {
+    margin-top: 0;
+}
+
+.widget :where(input, button) {
+    max-width: 100%;
+}
+
+.wp-tw-content :where(ul, ol) {
+    padding-left: 1.5rem;
+}
+
+.wp-tw-content ul {
+    list-style: disc;
+}
+
+.wp-tw-content ol {
+    list-style: decimal;
+}
+
+.wp-tw-content table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.wp-tw-content :where(th, td) {
+    border: 1px solid currentColor;
+    padding: 0.5rem;
+}
+
+.screen-reader-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

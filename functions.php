@@ -28,9 +28,9 @@ function wp_tw_theme_widgets_init() {
 		'name'          => __( 'Right Sidebar', 'wp-tw-theme' ),
 		'id'            => 'right-sidebar',
 		'description'   => __( 'Optional right sidebar. Set custom field right-sidebar to no on a post or page to hide it.', 'wp-tw-theme' ),
-		'before_widget' => '<section id="%1$s" class="widget %2$s border-b border-slate-200 py-5 last:border-b-0">',
+		'before_widget' => '<section id="%1$s" class="widget %2$s wp-tw-border border-b py-5 last:border-b-0">',
 		'after_widget'  => '</section>',
-		'before_title'  => '<h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-700">',
+		'before_title'  => '<h2 class="wp-tw-muted mb-3 text-sm font-semibold uppercase tracking-wide">',
 		'after_title'   => '</h2>',
 	] );
 }

@@ -12,12 +12,78 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: wp-tw-theme
 */
 
+:root {
+    --wp-tw-color-background: #f8fafc;
+    --wp-tw-color-surface: #ffffff;
+    --wp-tw-color-text: #020617;
+    --wp-tw-color-muted: #475569;
+    --wp-tw-color-border: #e2e8f0;
+    --wp-tw-color-accent: #2563eb;
+    --wp-tw-radius-card: 0.5rem;
+    --wp-tw-content-width: 72rem;
+    --wp-tw-content-narrow-width: 56rem;
+}
+
 html {
     scroll-behavior: smooth;
 }
 
 body {
     min-width: 320px;
+}
+
+.wp-tw-shell {
+    background: var(--wp-tw-color-background);
+    color: var(--wp-tw-color-text);
+}
+
+.wp-tw-site-header,
+.wp-tw-site-footer {
+    background: var(--wp-tw-color-surface);
+    color: var(--wp-tw-color-text);
+    border-color: var(--wp-tw-color-border);
+}
+
+.wp-tw-site-width {
+    max-width: var(--wp-tw-content-width);
+}
+
+.wp-tw-content-width {
+    max-width: var(--wp-tw-content-narrow-width);
+}
+
+.wp-tw-card {
+    background: var(--wp-tw-color-surface);
+    border-color: var(--wp-tw-color-border);
+    border-radius: var(--wp-tw-radius-card);
+}
+
+.wp-tw-muted {
+    color: var(--wp-tw-color-muted);
+}
+
+.wp-tw-link {
+    color: var(--wp-tw-color-accent);
+}
+
+.wp-tw-border {
+    border-color: var(--wp-tw-color-border);
+}
+
+.wp-tw-menu-toggle {
+    background: var(--wp-tw-color-surface);
+    color: var(--wp-tw-color-text);
+    border-color: var(--wp-tw-color-border);
+}
+
+.wp-tw-menu-toggle-line {
+    background: var(--wp-tw-color-text);
+}
+
+.wp-tw-mobile-menu {
+    background: var(--wp-tw-color-surface);
+    color: var(--wp-tw-color-text);
+    border-color: var(--wp-tw-color-border);
 }
 
 .wp-site-blocks img,
@@ -43,6 +109,7 @@ summary::-webkit-details-marker {
 }
 
 .wp-tw-content a {
+    color: var(--wp-tw-color-accent);
     text-decoration: underline;
     text-underline-offset: 0.18em;
 }
